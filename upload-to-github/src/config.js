@@ -17,9 +17,10 @@ export const config = {
   // The letter inside the envelope. Each string is one paragraph
   // and appears line by line.
   letter: [
-    "I've been meaning to tell you something, and I figured a plain text message just wouldn't do it justice.",
-    'Every conversation with you somehow ends too soon, and I always leave wanting to hear what you were going to say next.',
-    "So I made you this little corner of the internet, just to ask one small question…",
+    "There's something about spending time with you that I'd love to experience a little more.",
+    "I'd like to take you somewhere nice, share a good meal, talk about everything and nothing, and make a few more memories together.",
+    "Nothing extravagant. Just a little evening I'd genuinely look forward to.",
+    "So, how about dinner with me?",
   ],
 
   // ----- The date itself ------------------------------------------------
@@ -27,7 +28,7 @@ export const config = {
     // ISO date, YYYY-MM-DD
     day: '2026-12-26',
     // 24-hour time, HH:MM
-    startTime: '18:00',
+    startTime: "19:00",
     // Small line shown under the time on the card. '' to hide.
     timeNote: "I'll pick you up ♡",
     // How long the calendar event lasts, in minutes.
@@ -36,11 +37,11 @@ export const config = {
     // 'Asia/Ho_Chi_Minh'. Used so the calendar invite lands at the right hour.
     timeZone: 'Asia/Ho_Chi_Minh',
 
-    location: 'A little surprise ✨',
-    // Shown under the location. Replace once the venue is decided.
-    locationNote: 'Ho Chi Minh City · details coming soon',
+    location: "Manwah",
+    // Small line under the location, used only when address is ''.
+    locationNote: "",
     // Optional street address for the calendar invite & maps link. '' to hide.
-    address: '',
+    address: "Quận 5, TP. Hồ Chí Minh",
     dressCode: 'Black & white',
     // A short teaser line shown on the card.
     note: 'Good food, better company, and absolutely no pressure.',
