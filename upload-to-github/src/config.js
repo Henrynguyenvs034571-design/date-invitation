@@ -26,7 +26,7 @@ export const config = {
   // ----- The date itself ------------------------------------------------
   date: {
     // ISO date, YYYY-MM-DD
-    day: '2026-12-26',
+    day: '2026-12-30',
     // 24-hour time, HH:MM
     startTime: "19:00",
     // Small line shown under the time on the card. '' to hide.
