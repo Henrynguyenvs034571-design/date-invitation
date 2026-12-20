@@ -37,11 +37,11 @@ export const config = {
     // 'Asia/Ho_Chi_Minh'. Used so the calendar invite lands at the right hour.
     timeZone: 'Asia/Ho_Chi_Minh',
 
-    location: "Manwah",
+    location: "Naked Sushi",
     // Small line under the location, used only when address is ''.
     locationNote: "",
     // Optional street address for the calendar invite & maps link. '' to hide.
-    address: "Quận 5, TP. Hồ Chí Minh",
+    address: "193A/6 Nam Kỳ Khởi Nghĩa, Quận 3, TP. Hồ Chí Minh",
     dressCode: 'Black & white',
     // A short teaser line shown on the card.
     note: 'Good food, better company, and absolutely no pressure.',
